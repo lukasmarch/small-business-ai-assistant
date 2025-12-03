@@ -1,0 +1,6 @@
+campaign_id,name,channel,start_date,end_date,budget_pln,spend_pln,clicks,leads_generated,revenue_pln
+C001,New Year Promo,Facebook,2025-01-01,2025-01-07,1500,1200,800,25,6000
+C002,Winter Sale,Instagram,2025-01-05,2025-01-15,2000,1800,950,30,7500
+C003,SEO Blog Content,Organic,2024-12-01,2025-01-31,0,0,400,15,4500
+C004,Remarketing Q1,Google Ads,2025-01-10,2025-01-20,2500,2100,700,22,6800
+C005,Newsletter Relaunch,Email,2025-01-03,2025-01-10,500,300,350,10,3100

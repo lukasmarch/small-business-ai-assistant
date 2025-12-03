@@ -1,0 +1,6 @@
+lead_id,created_at,source,status,estimated_value_pln
+L001,2025-01-01,Website,New,1500
+L002,2025-01-02,Instagram,Contacted,2000
+L003,2025-01-03,Referral,Qualified,3500
+L004,2025-01-04,Facebook,Lost,0
+L005,2025-01-05,Website,Won,4200

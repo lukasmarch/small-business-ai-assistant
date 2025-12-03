@@ -1,0 +1,6 @@
+google-adk
+google-genai
+pandas
+nest_asyncio
+jupyter
+kaggle-secrets
